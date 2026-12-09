@@ -9,7 +9,8 @@ const Container = ({ children }) => {
   const isSilk = isSilkBrowser();
   const isFullyKiosk = isFullyKioskBrowser();
   const isHisense = isHisenseTV();
-  const shouldRotate = isSilk || isFullyKiosk || isHisense;
+  // const shouldRotate = isSilk || isFullyKiosk || isHisense;
+  const shouldRotate = true;
 
   const screenOrientation = window.screen.orientation.type;
   const isLandscape =

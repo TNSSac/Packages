@@ -17,7 +17,8 @@ const TimeDateDisplay = () => {
   }, []);
 
   // const isSilk = true;
-  const isSilk = isSilkBrowser() || isFullyKioskBrowser() || isHisenseTV();
+  //const isSilk = isSilkBrowser() || isFullyKioskBrowser() || isHisenseTV();
+  const isSilk = true;
 
   const containerStyle = isSilk
     ? {

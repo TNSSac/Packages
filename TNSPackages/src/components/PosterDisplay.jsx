@@ -10,7 +10,8 @@ const PosterDisplay = ({ packageFiles, current }) => {
   const imgClassName = isLandscape ? "rotated" : "";
   const styling = !isLandscape ? { width: "100vw", height: "auto" } : {};
 
-  const isSilk = isSilkBrowser();
+  // const isSilk = isSilkBrowser();
+  const isSilk = true;
 
   if (isSilk) {
     return (
