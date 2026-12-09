@@ -1,8 +1,15 @@
 import React from "react";
-import { isSilkBrowser } from "../utils/utilityFunctions";
+import {
+  isSilkBrowser,
+  isHisenseTV,
+  isFullyKioskBrowser,
+} from "../utils/utilityFunctions";
 
 const Container = ({ children }) => {
   const isSilk = isSilkBrowser();
+  const isFullyKiosk = isFullyKioskBrowser();
+  const isHisense = isHisenseTV();
+  const shouldRotate = isSilk || isFullyKiosk || isHisense;
 
   const screenOrientation = window.screen.orientation.type;
   const isLandscape =
@@ -11,7 +18,7 @@ const Container = ({ children }) => {
 
   const imgWrapClass = isLandscape ? "rotated-wrap" : "";
 
-  if (isSilk) {
+  if (shouldRotate) {
     return (
       <div
         style={{
