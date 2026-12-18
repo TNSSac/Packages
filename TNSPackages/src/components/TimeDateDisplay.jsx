@@ -109,7 +109,7 @@ const TimeDateDisplay = () => {
       <img
         src={qrCode}
         alt="QR Code"
-        style={{ width: "100px", height: "100px" }}
+        style={{ width: "200px", height: "200px" }}
       />
     </div>
   );
